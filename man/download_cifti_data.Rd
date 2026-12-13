@@ -18,9 +18,16 @@ download_cifti_data(
 \item{...}{additional arguments to \code{\link{download.file}}}
 }
 \value{
-Vector of file names
+Vector of file names that exist after downloading.
+May be of length zero if the resource is unavailable.
 }
 \description{
 Downloads CIFTI test data from
-\url{https://www.nitrc.org/frs/download.php/8541/cifti-2_test_data-1.2.zip}
+\url{https://www.nitrc.org/projects/cifti/}.  If that fails
+(e.g. the site is unreachable or returns a bot-check page), the
+NIfTI test files are downloaded from a mirror hosted on GitHub
+(the surface and T1w files are not available from the mirror).
+The function does not error if the resource is unavailable; it
+returns only the files that were successfully obtained and gives
+a warning otherwise.
 }

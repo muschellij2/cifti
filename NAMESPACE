@@ -28,15 +28,21 @@ export(readCIFTI)
 export(read_cifti)
 export(readcii)
 importFrom(R.utils,gunzip)
-importFrom(gifti,gifti_map_value)
-importFrom(gifti,is.gifti)
-importFrom(gifti,readgii)
+importFrom(gifti,
+  gifti_map_value,
+  is.gifti,
+  readgii
+)
 importFrom(oro.nifti,nifti)
-importFrom(utils,citation)
-importFrom(utils,download.file)
-importFrom(utils,unzip)
-importFrom(xml2,as_list)
-importFrom(xml2,read_xml)
-importFrom(xml2,xml_attrs)
-importFrom(xml2,xml_find_all)
-importFrom(xml2,xml_text)
+importFrom(utils,
+  citation,
+  download.file,
+  unzip
+)
+importFrom(xml2,
+  as_list,
+  read_xml,
+  xml_attrs,
+  xml_find_all,
+  xml_text
+)
